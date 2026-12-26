@@ -1,3 +1,7 @@
+# H15 Pro fork (einfall)
+
+Based on morcus v0.9.2. Install einfall/dreame-wet-dry-vacuum-h15-pro instead of the upstream repository. Both use the same domain. Adds a read-only German message sensor for dreame.hold.w2448e. Error bit 4096 indicates a full dirty water tank. A cleared error overrides stale tank telemetry. Other warnings and errors are reported numerically. No new controls. Original documentation below.
+
 # Dreame Wet & Dry Vacuum for Home Assistant
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://github.com/hacs/integration)
