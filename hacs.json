@@ -1,6 +1,1 @@
-{
-  "name": "Dreame Wet & Dry Vacuum (H15 Pro)",
-  "content_in_root": false,
-  "render_readme": true,
-  "homeassistant": "2025.1.0"
-}
+{"name": "Dreame H15 Pro Meldungen", "homeassistant": "2025.1.0", "render_readme": true}

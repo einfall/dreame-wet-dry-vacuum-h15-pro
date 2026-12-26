@@ -1,0 +1,16 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "H15 Pro",
+        "data": {
+          "source": "Dreame H15 Pro"
+        }
+      }
+    },
+    "abort": {
+      "no_source": "Kein aktiver H15 Pro (w2448e) gefunden.",
+      "already_configured": "Bereits eingerichtet."
+    }
+  }
+}

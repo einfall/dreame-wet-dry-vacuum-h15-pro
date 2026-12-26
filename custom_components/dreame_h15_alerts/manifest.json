@@ -1,0 +1,16 @@
+{
+  "domain": "dreame_h15_alerts",
+  "name": "Dreame H15 Pro Meldungen",
+  "version": "0.9.4",
+  "codeowners": [
+    "@einfall"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "dreame_wet_dry_vacuum"
+  ],
+  "documentation": "https://github.com/einfall/dreame-wet-dry-vacuum-h15-pro",
+  "iot_class": "cloud_push",
+  "integration_type": "service",
+  "requirements": []
+}
